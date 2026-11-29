@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Codevision | Business System & AI" width="100%" />
+  <img src="../banner.png" alt="Codevision | Business System & AI" width="100%" />
 </p>
 
 <h2 align="center">We build the systems companies run on.</h2>
